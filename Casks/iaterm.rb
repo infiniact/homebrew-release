@@ -1,13 +1,13 @@
 cask "iaterm" do
-  version "1.2.17"
+  version "1.2.19"
 
   on_arm do
-    sha256 "0a151d96d8919a05f7495a11b501051aed02963105c4f1351904e4e09e3cc692"
+    sha256 "031de25e17f5d83ce2137de35ee92d0b1f29134a52ae88e58f4a4c995755013c"
 
     url "https://github.com/infiniact/homebrew-iaterm/releases/download/v#{version}/IATerm_#{version}_arm64.dmg"
   end
   on_intel do
-    sha256 "5b2d3d81618b7e10c05e1cf31174277ca178cd57f34209405f1af336cbcbd3c6"
+    sha256 "e8666374989d3c7abc847d38f7c479b784f1c9c1edcbbb59608017a950907bca"
 
     url "https://github.com/infiniact/homebrew-iaterm/releases/download/v#{version}/IATerm_#{version}_x64.dmg"
   end
